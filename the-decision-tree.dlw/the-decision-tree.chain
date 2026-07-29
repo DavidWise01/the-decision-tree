@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 1973
+slug  : the-decision-tree
+seal  : ec3b07f2a26e80a3a5c58b690c008a4b52b7ed61fcd2c6c14f75a8628e9fdf48
+prev  : d84af8b13d982958007e487822a5db6b362a3716d577d01431bb50cea4aa695e
+link  : 2256801ca254a3f7c0146f34260181746aaa574b7affc5e87b4ac17e25f977ff
+head  : ed18c7776f0df6e24361405d19ce28e198f159bd9735cd5a71fbaed8e7895142
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
